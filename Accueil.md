@@ -9,9 +9,13 @@ Pour faire simple nous allons utilisé le monde de Godless, car a) il est déjà
 ### Les bases
 Voici ce que tout habitant du monde devrait connaître à son sujet.
 
+####  Soleil noir
+
+Il y  plus de 50 ans, une étrange eclipse solaire a débuté, sans jamais finir. Un étrange lumiˋere brunˆatre émane maintenant du soleil. L'agréable chaleur du soleil s'est transformé en une fournaise incessante, causant la planˋete de ce transformé en désert généralisé.
+
 #### L'environnement est dévasté
 
-Le [[Cataclysme]] à détruit le l'écosysteme du monde: 
+L'Éclipse à détruit le l'écosysteme du monde: 
 
 * La température à augmenté drastiquement, les glaces polaires ont fondu.
 * Le niveau de la mer a augmenté de 60 m, ce qui a engloutis les cités cotieres et causé des innondations partout.
