@@ -1,4 +1,4 @@
-Bienvenue sur le Wiki de ma première campagne avec le système Shadow of The Demon Lord.
+Bienvenue sur le Wiki de notre première campagne avec le système Shadow of The Demon Lord.
 
 ## Prémisse
 Les personnages de la campagne seront  des mercenaires dans un mode post-apocalyptiques qui font une mission d'enquête surnaturelle dans un donjon et dont le but est de détruire le monde?
@@ -9,11 +9,13 @@ Pour faire simple nous allons utilisé le monde de Godless, car a) il est déjà
 ### Les bases
 Voici ce que tout habitant du monde devrait connaître à son sujet.
 
-#### L'envionnement est dévasté
+#### L'environnement est dévasté
 
-Le [[Cataclysme]] à détruit le l'écosystem du monde. La température à augmenté drastiquement, les glaces polaires ont fondu.
+Le [[Cataclysme]] à détruit le l'écosysteme du monde: 
 
->The sea levels rose by over 200 feet, which drowned the coastal cities and caused widespread fl ooding all over the planet. The climate changes also spawned monster storms that battered some places and elsewhere created droughts that have lasted decades, turning verdant expanses into wastes.
+* La température à augmenté drastiquement, les glaces polaires ont fondu.
+* Le niveau de la mer a augmenté de 60 m, ce qui a engloutis les cités cotieres et causé des innondations partout.
+* Le climat aussi ˋa changé, créant des tempˆetes monstrueuse et des sécherese perdurant pendant des décénie.
 
 #### Les ressources sont rares
 
